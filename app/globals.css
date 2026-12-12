@@ -46,3 +46,20 @@
 .closing-footer a:focus-visible{outline-color:#fff}
 @media(max-width:760px){.visit{padding-block:42px 46px}.visit .section-label{margin-bottom:23px}.closing-layout{grid-template-columns:1fr;gap:25px}.closing-copy h2{font-size:clamp(41px,10vw,60px)}.closing-copy p{font-size:14px;margin-top:13px}.location-slip{width:100%;max-width:440px}.slip-top{padding:10px 14px}.slip-body{padding:16px 14px}.slip-body h3{font-size:23px}.slip-body p{margin:5px 0 0}.slip-link{padding:12px 14px;min-height:59px}.closing-footer-main{align-items:flex-start;flex-direction:column;gap:23px;padding:26px 0 22px}.footer-brand img{width:50px;height:50px}.footer-brand strong{font-size:24px}.footer-brand small{font-size:7px}.footer-nav{gap:14px;width:100%;justify-content:space-between;font-size:11px}.footer-nav .footer-top{width:30px;height:30px;margin-left:0}.closing-footer-bottom{align-items:flex-start;flex-direction:column;gap:6px;padding:13px 0 16px}.concept-notice{font-size:10px;line-height:1.5}.developer-credit{align-self:flex-end}}
 @media(prefers-reduced-motion:reduce){.slip-link svg,.developer-credit svg{transition:none}}
+
+/* Compact gallery rail with swipe, arrows and full-size viewing. */
+.gallery.gallery-rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);grid-template-columns:none;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding:9px 5px 16px;align-items:start}
+.gallery-rail .gallery-card{scroll-snap-align:start;transform:none;margin:0;width:100%;grid-column:auto;justify-self:stretch;min-width:0}
+.gallery-rail .gallery-card:nth-child(even){margin-top:20px}
+.gallery-rail .gallery-card:hover{transform:translateY(-4px)}
+.gallery-rail .gallery-frame img{aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.gallery-rail .gallery-colour img,.gallery-rail .gallery-2:not(.gallery-colour) img[src$="food.jpg"]{filter:none}
+.gallery-controls{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:12px;color:var(--muted);font-size:11px}
+.gallery-controls>div,.lightbox-controls{display:flex;align-items:center;gap:8px}
+.gallery-controls button,.lightbox-controls button{width:40px;height:40px;border:1px solid var(--ink);background:transparent;flex:none;font-size:21px}
+.gallery-controls button:disabled{opacity:.3;cursor:default}
+.gallery-controls button:not(:disabled):hover,.lightbox-controls button:hover{background:var(--ink);color:#fff}
+.lightbox-controls{justify-content:space-between;margin-top:12px}
+.lightbox-controls p{margin:0;line-height:1.25}
+.lightbox-controls p small{display:block;font:11px var(--sans);color:var(--muted);margin-top:4px}
+@media(max-width:760px){.gallery.gallery-rail{grid-auto-columns:76%;gap:16px;margin-inline:-5px;padding-inline:5px}.gallery-rail .gallery-card:nth-child(even){margin-top:10px}.gallery-controls{margin-top:8px}.gallery-controls button{width:36px;height:36px}}
