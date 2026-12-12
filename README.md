@@ -9,3 +9,5 @@ Proposed demo domain: eleven11.byraju.in. Do not imply official affiliation befo
 ## Additional photo pack
 
 Extract the six optimized WebP files into `public/images/` (preserve names). The static build detects them automatically and uses the wide café photo for the experience section, ramen for the menu, and the other four for the gallery. Existing photos remain as fallbacks if the pack has not been uploaded. Confirm photo permissions before official publication.
+
+Alternatively, upload the unchanged `eleven11-optimized-photos.zip` to the repository root. The development/build script extracts only the six known WebP entries into `public/images/`, validates their format, and the gallery picks them up automatically. No manual extraction is necessary.
